@@ -1,0 +1,13 @@
+# Runtime dependencies. Install the package itself with `pip install -e .`,
+# which resolves these from pyproject.toml; this file is provided for
+# environments that pin dependencies separately.
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.4
+pyogrio>=0.7
+numpy>=1.24
+typer>=0.12
+rich>=13.0
+pydantic>=2.5
+pyyaml>=6.0
+pyarrow>=14.0
